@@ -1,0 +1,6 @@
+data
+.venv
+*.mp4
+*.docx
+*.pptx
+.DS_Store
